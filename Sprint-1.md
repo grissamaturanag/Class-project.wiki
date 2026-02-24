@@ -30,7 +30,8 @@
 
 ## 4. Historias de Usuario
 (solo liste el nombre de las HU)
-### HU-01 – Nombre
+### HU-01 – Crear usuario
+### HU-01 – Registrar mascota
 
 
 ---
